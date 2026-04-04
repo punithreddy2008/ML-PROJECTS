@@ -1,0 +1,5 @@
+,filter_type,customer_count,avg_lifetime_value,total_revenue_2024
+0,HIGH SPEND OR PREMIUM ,4,7475.0,3870.0
+1,"STATE [CA,TX,NY] AND AGE 25-45 ",6,4380.0,3515.5
+2,COMPANY EMAIL NOT IT ,0,,0.0
+3,MATCHING CUSTOMERS ,3,6900.0,2770.0
